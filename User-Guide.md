@@ -61,7 +61,7 @@ zilminer --max-submit=1 --farm-recheck 10000 --work-timeout=7200 --farm-retries=
 
 The setup architecture is shown below in the image. All communications amongst these three parties is via JSON-RPC.
 
-![](https://imgur.com/a/jQn7o5K)
+![many to many](https://imgur.com/a/jQn7o5K)
 
 * The Zilliqa nodes will be running on a CPU cluster to process transactions and carrying out the pBFT consensus to receive rewards.
 * The GPU rigs will run Zilminer on a separate GPU cluster to do PoW mining and provide PoW solutions via the Mining proxy to CPU cluster.
