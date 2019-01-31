@@ -112,7 +112,7 @@ For all your CPU nodes, you will have to edit the `constants.xml` file in your c
 
 Key in the following command in your command prompt:
 ```
-zilminer --max-submit=1 --farm-recheck 10000 --work-timeout=7200 --farm-retries=100 --retry-delay=10 --ergodicity=2 -P zil://wallet_address.worker_name@proxy_ip:proxy_port/api
+zilminer -P zil://wallet_address.worker_name@proxy_ip:proxy_port/api
 ```
 
 > **NOTE:** Change the *wallet_address*,  *worker_name*,  *proxy_ip*, and  *proxy_port*  accordingly.
