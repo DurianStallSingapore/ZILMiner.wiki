@@ -46,7 +46,7 @@ curl https://ipinfo.io/ip
 
 Key in the following command in your command prompt:
 ```
-zilminer --max-submit=1 --farm-recheck 10000 --work-timeout=7200 --farm-retries=100 --retry-delay=10 --ergodicity=2 -P zil://wallet_address.worker_name@zil_node_ip:get_work_port
+zilminer -P zil://wallet_address.worker_name@zil_node_ip:get_work_port
 ```
 
 > **NOTE:** Change the *wallet_address*,  *worker_name*,  *zil_node_ip*, and  *get_work_port*  accordingly.
